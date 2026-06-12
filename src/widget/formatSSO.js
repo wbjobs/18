@@ -3,7 +3,7 @@ export const formatSSO = (url, ssoUserString) => {
         const ssoUserObj = JSON.parse(ssoUserString);
         const tokenExists = ssoUserObj.accessToken;
         return url.replace('{{SSO}}', tokenExists
-            ? decodeURIComponent(ssoUserObj.accessToken)
+            ? encodeURIComponent(ssoUserObj.accessToken)
             : '');
     }
 

@@ -84,6 +84,7 @@ const render = (content) => {
 			  handleWindow({openWindow, displayIniFrame, shouldOpenPluginInboundWebview, displaySuccessMessage});
 		  }
 		  else{
+			  content.url = formatSSO(content.url, null);
 			  handleWindow({openWindow, displayIniFrame, shouldOpenPluginInboundWebview, displaySuccessMessage});
 		  }
 	  }
