@@ -84,6 +84,7 @@ const render = (content) => {
 			  handleWindow({openWindow, displayIniFrame, shouldOpenPluginInboundWebview, displaySuccessMessage});
 		  }
 		  else{
+			  content.url = content.url.replace('{{SSO}}', '');
 			  handleWindow({openWindow, displayIniFrame, shouldOpenPluginInboundWebview, displaySuccessMessage});
 		  }
 	  }
